@@ -1,0 +1,1 @@
+Para empezar, sugerimos que te sumes al [servidor de discord](https://discord.gg/mGJ9fYwRZB).
